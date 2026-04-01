@@ -1,4 +1,4 @@
-<img src="../images/ODS_Logo.png" width="60%">
+<img src="https://github.com/ODS-IS-EDCS/.github/blob/main/images/ODS_Logo.png" width="60%">
 
 ## Open Data Spaces 奥能登版デジタルライフライン 関連リポジトリ
 
